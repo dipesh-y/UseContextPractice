@@ -1,6 +1,4 @@
-# 🧠 mynotes.md (Easy • Interactive • Zero Confusion)
 
-```md
 # 🧠 React useContext – My Personal Notes
 
 ## ❓ Why useContext exists?
@@ -48,8 +46,3 @@ Copy code
 
 Context/ → only createContext
 Providers/ → state + logic
-
-yaml
-Copy code
-
----
